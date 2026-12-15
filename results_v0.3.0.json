@@ -1,0 +1,206 @@
+{
+ "primary": {
+  "plain_rho1": {
+   "lock_rate": 0.0,
+   "ttl_median_censored": 2000.0,
+   "energy_median": 77.13699316380496,
+   "final_err_median": 1.3271466831290524,
+   "final_err_iqr": 0.1304161422907153,
+   "kick_corr": 1.0,
+   "err_corr": -0.002250212937434593,
+   "mean_rho": 1.0,
+   "anchor_err": null,
+   "nonanchor_err": 1.3183956310338312
+  },
+  "subset025_floor008": {
+   "lock_rate": 1.0,
+   "ttl_median_censored": 13.0,
+   "energy_median": 59.39560105708428,
+   "final_err_median": 0.12165193843026198,
+   "final_err_iqr": 0.018540072744539227,
+   "kick_corr": 0.37275631616410526,
+   "err_corr": -0.0031790097355507497,
+   "mean_rho": 0.6900000000000002,
+   "anchor_err": 0.03448435547670446,
+   "nonanchor_err": 0.15062807274635784
+  },
+  "subset05": {
+   "lock_rate": 0.015625,
+   "ttl_median_censored": 2000.0,
+   "energy_median": 64.97025178619091,
+   "final_err_median": 0.286864702693857,
+   "final_err_iqr": 0.045407576869919475,
+   "kick_corr": 0.3148379709489588,
+   "err_corr": 0.012493635092610918,
+   "mean_rho": 0.5,
+   "anchor_err": 0.03532881518471859,
+   "nonanchor_err": 0.5368493478089824
+  },
+  "trusted025": {
+   "lock_rate": 0.0,
+   "ttl_median_censored": 2000.0,
+   "energy_median": 47.23260857775435,
+   "final_err_median": 0.7180185298628154,
+   "final_err_iqr": 0.08947175212028857,
+   "kick_corr": 0.6144852606128202,
+   "err_corr": 0.059118272153750144,
+   "mean_rho": 0.75,
+   "anchor_err": 0.03581179827582886,
+   "nonanchor_err": 0.9417294521073482
+  },
+  "voted025": {
+   "lock_rate": 0.0,
+   "ttl_median_censored": 2000.0,
+   "energy_median": 49.33049663765941,
+   "final_err_median": 0.721736845488407,
+   "final_err_iqr": 0.138036933772958,
+   "kick_corr": 0.6176799676808097,
+   "err_corr": 0.057229407951708534,
+   "mean_rho": 0.752189298822608,
+   "anchor_err": 0.035915016500016786,
+   "nonanchor_err": 0.9505528522245242
+  },
+  "voted025_adaptive": {
+   "lock_rate": 1.0,
+   "ttl_median_censored": 28.0,
+   "energy_median": 60.09649596729554,
+   "final_err_median": 0.09976630969568492,
+   "final_err_iqr": 0.008385896996887798,
+   "kick_corr": 0.20207007595176815,
+   "err_corr": -8.092974298312451e-05,
+   "mean_rho": 0.6985533376587543,
+   "anchor_err": 0.034011905966284256,
+   "nonanchor_err": 0.12210027048827077
+  }
+ },
+ "robust": {
+  "plain_rho1": {
+   "lock_rate": 0.0,
+   "ttl_median_censored": 2000.0,
+   "energy_median": 80.37778481792651,
+   "final_err_median": 1.3149407523496046,
+   "final_err_iqr": 0.10361303209361106,
+   "kick_corr": 1.0,
+   "err_corr": -0.0027827059885546647,
+   "mean_rho": 1.0,
+   "anchor_err": null,
+   "nonanchor_err": 1.3009057926202
+  },
+  "subset025_floor008": {
+   "lock_rate": 1.0,
+   "ttl_median_censored": 14.0,
+   "energy_median": 58.90070449250148,
+   "final_err_median": 0.1212820641472757,
+   "final_err_iqr": 0.014637292535616755,
+   "kick_corr": 0.3785014727988915,
+   "err_corr": -0.0028282336685340535,
+   "mean_rho": 0.6900000000000002,
+   "anchor_err": 0.03389275005439976,
+   "nonanchor_err": 0.15129198039927297
+  },
+  "subset05": {
+   "lock_rate": 0.015625,
+   "ttl_median_censored": 2000.0,
+   "energy_median": 64.99928700431698,
+   "final_err_median": 0.2919769252111827,
+   "final_err_iqr": 0.03996578469358408,
+   "kick_corr": 0.315013024362223,
+   "err_corr": 0.01043179710040472,
+   "mean_rho": 0.5,
+   "anchor_err": 0.03503265301889414,
+   "nonanchor_err": 0.5518362766051983
+  },
+  "trusted025": {
+   "lock_rate": 0.0,
+   "ttl_median_censored": 2000.0,
+   "energy_median": 47.30269078448156,
+   "final_err_median": 0.726857354033411,
+   "final_err_iqr": 0.11619674156433857,
+   "kick_corr": 0.6159531112792344,
+   "err_corr": 0.06293671202107927,
+   "mean_rho": 0.75,
+   "anchor_err": 0.03523916169825671,
+   "nonanchor_err": 0.9470616523731449
+  },
+  "voted025": {
+   "lock_rate": 0.0,
+   "ttl_median_censored": 2000.0,
+   "energy_median": 49.65946279591955,
+   "final_err_median": 0.7058317142341304,
+   "final_err_iqr": 0.1285544718781565,
+   "kick_corr": 0.616010271228992,
+   "err_corr": 0.06367169722166689,
+   "mean_rho": 0.7519083142512826,
+   "anchor_err": 0.034963721985351505,
+   "nonanchor_err": 0.9399402870804897
+  },
+  "voted025_adaptive": {
+   "lock_rate": 1.0,
+   "ttl_median_censored": 35.5,
+   "energy_median": 59.38545822835877,
+   "final_err_median": 0.10014847608947683,
+   "final_err_iqr": 0.005688451491691213,
+   "kick_corr": 0.20470344736004928,
+   "err_corr": 0.00047401075029285326,
+   "mean_rho": 0.6981782599598374,
+   "anchor_err": 0.033403023113326824,
+   "nonanchor_err": 0.12303268253208881
+  }
+ },
+ "exploratory": {
+  "trusted025_adaptive": {
+   "lock_rate": 1.0,
+   "ttl_median_censored": 3.0,
+   "energy_median": 61.32072657320319,
+   "final_err_median": 0.09988031569523434,
+   "final_err_iqr": 0.00842735768117299,
+   "kick_corr": 0.20374216509751422,
+   "err_corr": 3.6791916111464054e-05,
+   "mean_rho": 0.696782226341954,
+   "anchor_err": 0.03439739137507018,
+   "nonanchor_err": 0.12209798912712609
+  },
+  "subset025_floor005": {
+   "lock_rate": 0.890625,
+   "ttl_median_censored": 21.5,
+   "energy_median": 56.32357892740368,
+   "final_err_median": 0.1672087021788371,
+   "final_err_iqr": 0.02723675498204431,
+   "kick_corr": 0.46263079516106165,
+   "err_corr": -0.00482525230667116,
+   "mean_rho": 0.7124999999999999,
+   "anchor_err": 0.03465119911206282,
+   "nonanchor_err": 0.21115948702771603
+  },
+  "subset025_floor010": {
+   "lock_rate": 1.0,
+   "ttl_median_censored": 11.0,
+   "energy_median": 60.9665114791628,
+   "final_err_median": 0.10416508096980365,
+   "final_err_iqr": 0.01531944019550549,
+   "kick_corr": 0.3255818459801569,
+   "err_corr": -0.0021920759390892416,
+   "mean_rho": 0.6749999999999998,
+   "anchor_err": 0.03442868752117531,
+   "nonanchor_err": 0.12753328819314838
+  }
+ },
+ "verdicts_primary": {
+  "F1": true,
+  "F2": true,
+  "F3": true,
+  "F4": true
+ },
+ "verdicts_robust": {
+  "F1": true,
+  "F2": true,
+  "F3": true,
+  "F4": true
+ },
+ "verdicts": {
+  "F1": true,
+  "F2": true,
+  "F3": true,
+  "F4": true
+ }
+}
